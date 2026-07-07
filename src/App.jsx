@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 
+const profilePic = new URL('./assets/JRDQ4614.JPG', import.meta.url).href
+
 const NAME = 'Muhammad Abubaker Anwar'
 const ROLES = [
   'Full-Stack Developer',
@@ -208,39 +210,44 @@ export default function App() {
       <header className="hero">
         <div className="hero-grid-bg" aria-hidden="true" />
         <div className="container">
-          <div className="terminal">
+          <div className="terminal hero-layout">
             <div className="terminal-bar">
               <span className="dot" style={{ background: '#e8544d' }} />
               <span className="dot" style={{ background: '#e8a33d' }} />
               <span className="dot" style={{ background: '#4fd9c5' }} />
               <span className="title">whoami.sh</span>
             </div>
-            <div className="terminal-body">
-              <p className="terminal-line"><span className="prompt">$</span> whoami</p>
-              <h1 className="hero-name">{NAME}</h1>
-              <p className="hero-role-line">
-                {typed}
-                <span className="cursor" />
-              </p>
-              <p className="hero-desc">
-                3+ years shipping responsive websites, high-converting landing pages,
-                custom WordPress plugins, AI chatbot integrations, and full-stack apps —
-                end to end, remotely, for teams and clients worldwide.
-              </p>
-              <div className="hero-actions">
-                <a
-                  className="btn btn-primary"
-                  href="#projects"
-                  onClick={(e) => {
-                    e.preventDefault()
-                    document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })
-                  }}
-                >
-                  View projects →
-                </a>
-                <a className="btn btn-ghost" href="mailto:abubakeranwar859@gmail.com">
-                  Get in touch
-                </a>
+            <div className="terminal-body hero-content">
+              <div className="hero-text">
+                <p className="terminal-line"><span className="prompt">$</span> whoami</p>
+                <h1 className="hero-name">{NAME}</h1>
+                <p className="hero-role-line">
+                  {typed}
+                  <span className="cursor" />
+                </p>
+                <p className="hero-desc">
+                  3+ years shipping responsive websites, high-converting landing pages,
+                  custom WordPress plugins, AI chatbot integrations, and full-stack apps —
+                  end to end, remotely, for teams and clients worldwide.
+                </p>
+                <div className="hero-actions">
+                  <a
+                    className="btn btn-primary"
+                    href="#projects"
+                    onClick={(e) => {
+                      e.preventDefault()
+                      document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })
+                    }}
+                  >
+                    View projects →
+                  </a>
+                  <a className="btn btn-ghost" href="mailto:abubakeranwar859@gmail.com">
+                    Get in touch
+                  </a>
+                </div>
+              </div>
+              <div className="hero-photo-wrap">
+                <img src={profilePic} alt="Muhammad Abubaker Anwar" className="hero-photo" />
               </div>
             </div>
           </div>
