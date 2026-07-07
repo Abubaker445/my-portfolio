@@ -62,7 +62,7 @@ const EXPERIENCE = [
     org: 'Fiverr & Upwork',
     points: [
       'Designed and built WordPress sites, Shopify stores, landing pages, and full-stack apps for clients worldwide.',
-      'Delivered the Derma App — full-stack build with an ASP.NET Core MVC backend, React frontend, REST APIs, and auth.',
+      'Delivered a full-stack web application with an backend, React frontend, RESTful APIs, user authentication, and database management.',
       'Ran every project end-to-end independently, maintaining consistent 5-star ratings.',
     ],
   },
@@ -272,9 +272,9 @@ export default function App() {
             <div className="meta-row"><span className="k">Role</span><span className="v">Software Engineer</span></div>
             <div className="meta-row"><span className="k">Focus</span><span className="v">Full-Stack · CMS</span></div>
             <div className="meta-row"><span className="k">Location</span><span className="v">Remote-first</span></div>
-            <div className="meta-row"><span className="k">Education</span><span className="v">BSc CS, NUML</span></div>
-            <div className="meta-row"><span className="k">Cert.</span><span className="v">React — W3Schools</span></div>
-            <div className="meta-row"><span className="k">Status</span><span className="v" style={{ color: '#4fd9c5' }}>Open to work</span></div>
+            <div className="meta-row"><span className="k">Education</span><span className="v">BS CS, NUML</span></div>
+            
+           
           </div>
         </div>
       </Section>
@@ -345,7 +345,7 @@ export default function App() {
 
       <footer>
         <div className="container">
-          © {new Date().getFullYear()} {NAME} · built with React
+          © {new Date().getFullYear()} {NAME}
         </div>
       </footer>
     </>
