@@ -221,6 +221,9 @@ export default function App() {
               <div className="hero-text">
                 <p className="terminal-line"><span className="prompt">$</span> whoami</p>
                 <h1 className="hero-name">{NAME}</h1>
+                <div className="hero-photo-mobile-wrap">
+                  <img src={profilePic} alt="Muhammad Abubaker Anwar" className="hero-photo hero-photo-mobile" />
+                </div>
                 <p className="hero-role-line">
                   {typed}
                   <span className="cursor" />
